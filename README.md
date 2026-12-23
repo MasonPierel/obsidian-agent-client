@@ -134,3 +134,9 @@ EN: MIT License.
 CN: MIT 开源协议。
 EN: Give a star if helpful.
 CN: 有用欢迎 Star ⭐
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
