@@ -124,3 +124,13 @@ Thanks to everyone who has contributed!
 <a href="https://github.com/RAIT-09/obsidian-agent-client/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=RAIT-09/obsidian-agent-client" alt="Contributors" />
 </a>
+
+
+## 🤝 Contributing / 贡献
+EN: Issues and PRs are welcome.
+CN: 欢迎提交 Issue 和 PR。
+## 📄 License / 许可证
+EN: MIT License.
+CN: MIT 开源协议。
+EN: Give a star if helpful.
+CN: 有用欢迎 Star ⭐
